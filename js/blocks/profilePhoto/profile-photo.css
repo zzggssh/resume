@@ -1,0 +1,11 @@
+.profile-photo {
+    grid-area: 1 / 1 / 2 / 2;
+    width: 100%;
+    border-radius: 12px;
+}
+
+@media screen and (width < 600px) {
+    .profile-photo {
+        grid-area: 1 / 2 / 2 / 3;
+    }
+}
